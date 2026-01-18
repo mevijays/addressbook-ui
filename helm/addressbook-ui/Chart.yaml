@@ -1,0 +1,13 @@
+apiVersion: v2
+name: addressbook-ui
+description: A Helm chart for Address Book UI application
+type: application
+version: 0.1.0
+appVersion: "1.0.0"
+keywords:
+  - addressbook
+  - react
+  - frontend
+maintainers:
+  - name: DevOps Team
+home: https://github.com/your-org/addressbook-ui

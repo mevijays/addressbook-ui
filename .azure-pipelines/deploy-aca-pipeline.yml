@@ -1,0 +1,113 @@
+trigger: none
+
+pr: none
+
+resources:
+  pipelines:
+    - pipeline: build
+      source: 'addressbook-ui-build'
+      trigger:
+        branches:
+          include:
+            - main
+
+pool:
+  vmImage: 'ubuntu-latest'
+
+variables:
+  - group: 'addressbook-ui-variables'
+  - name: acrName
+    value: '$(ACR_NAME)'
+  - name: resourceGroup
+    value: '$(AZURE_RESOURCE_GROUP)'
+  - name: containerAppName
+    value: 'addressbook-ui'
+  - name: imageName
+    value: 'addressbook-ui'
+
+stages:
+  - stage: BuildAndPush
+    displayName: 'Build and Push to ACR'
+    jobs:
+      - job: BuildPush
+        displayName: 'Build and Push Docker Image'
+        steps:
+          - task: AzureCLI@2
+            displayName: 'Login to Azure Container Registry'
+            inputs:
+              azureSubscription: '$(AZURE_SERVICE_CONNECTION)'
+              scriptType: 'bash'
+              scriptLocation: 'inlineScript'
+              inlineScript: |
+                az acr login --name $(acrName)
+
+          - task: Docker@2
+            displayName: 'Build Docker image'
+            inputs:
+              command: build
+              Dockerfile: '**/Dockerfile'
+              buildContext: '$(Build.SourcesDirectory)'
+              arguments: '--build-arg VITE_API_URL=$(BACKEND_API_URL)'
+              tags: |
+                $(Build.BuildId)
+                latest
+
+          - task: Docker@2
+            displayName: 'Push to ACR'
+            inputs:
+              command: push
+              containerRegistry: '$(AZURE_SERVICE_CONNECTION)'
+              repository: '$(imageName)'
+              tags: |
+                $(Build.BuildId)
+                latest
+
+  - stage: DeployToStaging
+    displayName: 'Deploy to Staging'
+    dependsOn: BuildAndPush
+    condition: succeeded()
+    jobs:
+      - deployment: DeployStaging
+        displayName: 'Deploy to Staging Container App'
+        environment: 'staging'
+        strategy:
+          runOnce:
+            deploy:
+              steps:
+                - task: AzureCLI@2
+                  displayName: 'Deploy to Azure Container Apps'
+                  inputs:
+                    azureSubscription: '$(AZURE_SERVICE_CONNECTION)'
+                    scriptType: 'bash'
+                    scriptLocation: 'inlineScript'
+                    inlineScript: |
+                      az containerapp update \
+                        --name $(containerAppName)-staging \
+                        --resource-group $(resourceGroup) \
+                        --image $(acrName).azurecr.io/$(imageName):$(Build.BuildId) \
+                        --set-env-vars VITE_API_URL=$(BACKEND_API_URL_STAGING)
+
+  - stage: DeployToProduction
+    displayName: 'Deploy to Production'
+    dependsOn: DeployToStaging
+    condition: succeeded()
+    jobs:
+      - deployment: DeployProduction
+        displayName: 'Deploy to Production Container App'
+        environment: 'production'
+        strategy:
+          runOnce:
+            deploy:
+              steps:
+                - task: AzureCLI@2
+                  displayName: 'Deploy to Azure Container Apps'
+                  inputs:
+                    azureSubscription: '$(AZURE_SERVICE_CONNECTION)'
+                    scriptType: 'bash'
+                    scriptLocation: 'inlineScript'
+                    inlineScript: |
+                      az containerapp update \
+                        --name $(containerAppName) \
+                        --resource-group $(resourceGroup) \
+                        --image $(acrName).azurecr.io/$(imageName):$(Build.BuildId) \
+                        --set-env-vars VITE_API_URL=$(BACKEND_API_URL)

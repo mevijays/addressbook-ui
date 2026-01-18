@@ -1,0 +1,114 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - link "A Address Book" [ref=e7] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e9]: A
+        - generic [ref=e10]: Address Book
+      - navigation [ref=e11]:
+        - link "🏠 Home" [ref=e12] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e13]: 🏠
+          - generic [ref=e14]: Home
+        - link "➕ Add Address" [ref=e15] [cursor=pointer]:
+          - /url: /add
+          - generic [ref=e16]: ➕
+          - generic [ref=e17]: Add Address
+        - link "👥 Users" [ref=e18] [cursor=pointer]:
+          - /url: /users
+          - generic [ref=e19]: 👥
+          - generic [ref=e20]: Users
+      - button "Toggle theme" [ref=e22] [cursor=pointer]:
+        - generic [ref=e24]: ☀️
+  - main [ref=e25]:
+    - generic [ref=e27]:
+      - generic [ref=e28]:
+        - generic [ref=e29]:
+          - heading "Users" [level=1] [ref=e30]
+          - paragraph [ref=e31]: Manage all your contacts in one place
+        - link "➕ Add New User" [ref=e32] [cursor=pointer]:
+          - /url: /add
+          - generic [ref=e33]: ➕
+          - text: Add New User
+      - generic [ref=e34]:
+        - generic [ref=e35]:
+          - button "🔍 All Fields" [ref=e36] [cursor=pointer]:
+            - generic [ref=e37]: 🔍
+            - text: All Fields
+          - button "👤 By Name" [ref=e38] [cursor=pointer]:
+            - generic [ref=e39]: 👤
+            - text: By Name
+          - button "🏙️ By City" [ref=e40] [cursor=pointer]:
+            - generic [ref=e41]: 🏙️
+            - text: By City
+        - generic [ref=e42]:
+          - generic [ref=e43]:
+            - generic [ref=e44]: 🔍
+            - textbox "Search by name, email, city..." [ref=e45]
+          - generic [ref=e46]:
+            - generic [ref=e47]: "2"
+            - generic [ref=e48]: of
+            - generic [ref=e49]: "2"
+            - generic [ref=e50]: users
+      - table [ref=e53]:
+        - rowgroup [ref=e54]:
+          - row "Name Email Phone City Actions" [ref=e55]:
+            - columnheader "Name" [ref=e56]
+            - columnheader "Email" [ref=e57]
+            - columnheader "Phone" [ref=e58]
+            - columnheader "City" [ref=e59]
+            - columnheader "Actions" [ref=e60]
+        - rowgroup [ref=e61]:
+          - row "TU Test2 User 123 Test Street test@example.co 555-123466 TestCity, TS 👁️ View ✏️ Edit 🗑️ Delete" [ref=e62]:
+            - cell "TU Test2 User 123 Test Street" [ref=e63]:
+              - generic [ref=e64]:
+                - generic [ref=e65]: TU
+                - generic [ref=e66]:
+                  - generic [ref=e67]: Test2 User
+                  - generic [ref=e68]: 123 Test Street
+            - cell "test@example.co" [ref=e69]
+            - cell "555-123466" [ref=e70]
+            - cell "TestCity, TS" [ref=e71]:
+              - generic [ref=e72]: TestCity, TS
+            - cell "👁️ View ✏️ Edit 🗑️ Delete" [ref=e73]:
+              - generic [ref=e74]:
+                - button "👁️ View" [ref=e75] [cursor=pointer]
+                - link "✏️ Edit" [ref=e76] [cursor=pointer]:
+                  - /url: /edit/1
+                - button "🗑️ Delete" [ref=e77] [cursor=pointer]
+          - row "bd bvvv dem Allahabad de@de.c 45454545 dfgdfgdfg, dfgdfg 👁️ View ✏️ Edit 🗑️ Delete" [ref=e78]:
+            - cell "bd bvvv dem Allahabad" [ref=e79]:
+              - generic [ref=e80]:
+                - generic [ref=e81]: bd
+                - generic [ref=e82]:
+                  - generic [ref=e83]: bvvv dem
+                  - generic [ref=e84]: Allahabad
+            - cell "de@de.c" [ref=e85]
+            - cell "45454545" [ref=e86]
+            - cell "dfgdfgdfg, dfgdfg" [ref=e87]:
+              - generic [ref=e88]: dfgdfgdfg, dfgdfg
+            - cell "👁️ View ✏️ Edit 🗑️ Delete" [ref=e89]:
+              - generic [ref=e90]:
+                - button "👁️ View" [ref=e91] [cursor=pointer]
+                - link "✏️ Edit" [ref=e92] [cursor=pointer]:
+                  - /url: /edit/3
+                - button "🗑️ Delete" [ref=e93] [cursor=pointer]
+  - contentinfo [ref=e94]:
+    - generic [ref=e96]:
+      - generic [ref=e97]:
+        - generic [ref=e99]: A
+        - generic [ref=e100]:
+          - text: Address Book
+          - paragraph [ref=e101]: Manage your contacts easily
+      - generic [ref=e102]:
+        - link "Privacy" [ref=e103] [cursor=pointer]:
+          - /url: "#"
+        - link "Terms" [ref=e104] [cursor=pointer]:
+          - /url: "#"
+        - link "Help" [ref=e105] [cursor=pointer]:
+          - /url: "#"
+      - paragraph [ref=e106]: © 2026 Address Book. All rights reserved.
+```

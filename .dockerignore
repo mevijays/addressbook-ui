@@ -1,0 +1,46 @@
+# Dependencies
+node_modules
+npm-debug.log
+
+# Build artifacts
+dist
+coverage
+
+# Development
+.git
+.gitignore
+.env*.local
+
+# Test files
+**/__tests__
+**/*.test.ts
+**/*.test.tsx
+**/*.spec.ts
+e2e
+
+# IDE and OS
+.vscode
+.idea
+*.swp
+*.swo
+.DS_Store
+
+# Documentation
+*.md
+!README.md
+
+# Config files not needed in container
+.eslintrc*
+.prettierrc*
+jest.config.js
+vitest.config.ts
+playwright.config.ts
+tsconfig*.json
+
+# Misc
+.dockerignore
+Dockerfile
+docker-compose*.yml
+helm
+.github
+.azure-pipelines
