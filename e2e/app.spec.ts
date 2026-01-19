@@ -8,7 +8,7 @@ test.describe('Address Book E2E Tests', () => {
     test('should display home page with header and footer', async ({ page }) => {
         await expect(page.locator('header')).toBeVisible();
         await expect(page.locator('footer')).toBeVisible();
-        await expect(page.getByText('Address Book')).toBeVisible();
+        await expect(page.getByRole('heading', { name: 'Address Book' })).toBeVisible();
     });
 
     test('should toggle dark mode', async ({ page }) => {
@@ -72,12 +72,15 @@ test.describe('Address Book E2E Tests', () => {
         await expect(page.getByRole('button', { name: /By City/i })).toBeVisible();
     });
 
-    test('should show empty or loading state on users page', async ({ page }) => {
+    test('should show table or empty state on users page', async ({ page }) => {
         await page.goto('/users');
 
-        // Either shows addresses or loading/empty state
-        const hasContent = await page.locator('table, .animate-spin, text=No addresses found').first().isVisible();
-        expect(hasContent).toBe(true);
+        // Wait for loading to finish and check for table or empty state
+        await page.waitForTimeout(1000);
+        const tableVisible = await page.locator('table').isVisible();
+        const emptyStateVisible = await page.getByText('No addresses found').isVisible().catch(() => false);
+
+        expect(tableVisible || emptyStateVisible).toBe(true);
     });
 
     test('should navigate back home from add page', async ({ page }) => {
@@ -91,8 +94,8 @@ test.describe('Address Book E2E Tests', () => {
         await page.setViewportSize({ width: 375, height: 667 });
         await page.goto('/');
 
-        // Mobile navigation should be visible
-        await expect(page.locator('nav')).toBeVisible();
+        // Mobile navigation should be visible - use specific mobile nav selector
+        await expect(page.locator('nav.md\\:hidden')).toBeVisible();
     });
 
     test('should display features section on home page', async ({ page }) => {

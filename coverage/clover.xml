@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1768791465163" clover="3.2.0">
+  <project timestamp="1768791465163" name="All files">
+    <metrics statements="251" coveredstatements="194" conditionals="113" coveredconditionals="86" methods="62" coveredmethods="46" elements="426" coveredelements="326" complexity="0" loc="251" ncloc="251" packages="5" files="16" classes="16"/>
+    <package name="src">
+      <metrics statements="6" coveredstatements="6" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      <file name="App.tsx" path="/Users/vijay/code/azure-DevOps-lab/addressbook-ui/src/App.tsx">
+        <metrics statements="6" coveredstatements="6" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+        <line num="1" count="1" type="stmt"/>
+        <line num="2" count="1" type="stmt"/>
+        <line num="3" count="1" type="stmt"/>
+        <line num="4" count="1" type="stmt"/>
+        <line num="7" count="2" type="stmt"/>
+        <line num="23" count="1" type="stmt"/>
+      </file>
+    </package>
+    <package name="src.components.Address">
+      <metrics statements="63" coveredstatements="61" conditionals="57" coveredconditionals="56" methods="19" coveredmethods="18"/>
+      <file name="AddressForm.tsx" path="/Users/vijay/code/azure-DevOps-lab/addressbook-ui/src/components/Address/AddressForm.tsx">
+        <metrics statements="40" coveredstatements="38" conditionals="39" coveredconditionals="38" methods="9" coveredmethods="8"/>
+        <line num="1" count="5" type="stmt"/>
+        <line num="3" count="5" type="stmt"/>
+        <line num="12" count="5" type="stmt"/>
+        <line num="24" count="5" type="stmt"/>
+        <line num="30" count="84" type="stmt"/>
+        <line num="31" count="84" type="cond" truecount="2" falsecount="0"/>
+        <line num="32" count="84" type="stmt"/>
+        <line num="34" count="84" type="stmt"/>
+        <line num="35" count="17" type="cond" truecount="2" falsecount="0"/>
+        <line num="36" count="5" type="stmt"/>
+        <line num="40" count="84" type="stmt"/>
+        <line num="41" count="3" type="stmt"/>
+        <line num="43" count="3" type="cond" truecount="2" falsecount="0"/>
+        <line num="44" count="3" type="cond" truecount="2" falsecount="0"/>
+        <line num="45" count="3" type="cond" truecount="2" falsecount="0"/>
+        <line num="46" count="2" type="stmt"/>
+        <line num="47" count="1" type="cond" truecount="1" falsecount="1"/>
+        <line num="48" count="0" type="stmt"/>
+        <line num="50" count="3" type="cond" truecount="2" falsecount="0"/>
+        <line num="51" count="3" type="cond" truecount="2" falsecount="0"/>
+        <line num="52" count="3" type="cond" truecount="2" falsecount="0"/>
+        <line num="53" count="3" type="cond" truecount="2" falsecount="0"/>
+        <line num="54" count="3" type="cond" truecount="2" falsecount="0"/>
+        <line num="55" count="3" type="cond" truecount="2" falsecount="0"/>
+        <line num="57" count="3" type="stmt"/>
+        <line num="58" count="3" type="stmt"/>
+        <line num="61" count="84" type="stmt"/>
+        <line num="62" count="64" type="stmt"/>
+        <line num="63" count="64" type="stmt"/>
+        <line num="64" count="64" type="cond" truecount="2" falsecount="0"/>
+        <line num="65" count="1" type="stmt"/>
+        <line num="69" count="84" type="stmt"/>
+        <line num="70" count="3" type="stmt"/>
+        <line num="71" count="3" type="cond" truecount="2" falsecount="0"/>
+        <line num="72" count="1" type="stmt"/>
+        <line num="75" count="84" type="stmt"/>
+        <line num="87" count="84" type="stmt"/>
+        <line num="91" count="756" type="cond" truecount="2" falsecount="0"/>
+        <line num="117" count="0" type="stmt"/>
+        <line num="145" count="5" type="stmt"/>
+      </file>
+      <file name="AddressTable.tsx" path="/Users/vijay/code/azure-DevOps-lab/addressbook-ui/src/components/Address/AddressTable.tsx">
+        <metrics statements="11" coveredstatements="11" conditionals="6" coveredconditionals="6" methods="4" coveredmethods="4"/>
+        <line num="3" count="5" type="stmt"/>
+        <line num="12" count="5" type="stmt"/>
+        <line num="13" count="30" type="cond" truecount="2" falsecount="0"/>
+        <line num="14" count="15" type="stmt"/>
+        <line num="21" count="15" type="cond" truecount="2" falsecount="0"/>
+        <line num="22" count="1" type="stmt"/>
+        <line num="36" count="14" type="stmt"/>
+        <line num="61" count="21" type="stmt"/>
+        <line num="92" count="1" type="stmt"/>
+        <line num="105" count="1" type="stmt"/>
+        <line num="121" count="5" type="stmt"/>
+      </file>
+      <file name="DeleteDialog.tsx" path="/Users/vijay/code/azure-DevOps-lab/addressbook-ui/src/components/Address/DeleteDialog.tsx">
+        <metrics statements="4" coveredstatements="4" conditionals="5" coveredconditionals="5" methods="1" coveredmethods="1"/>
+        <line num="12" count="5" type="stmt"/>
+        <line num="20" count="28" type="cond" truecount="2" falsecount="0"/>
+        <line num="22" count="6" type="stmt"/>
+        <line num="83" count="5" type="stmt"/>
+      </file>
+      <file name="ViewAddressDialog.tsx" path="/Users/vijay/code/azure-DevOps-lab/addressbook-ui/src/components/Address/ViewAddressDialog.tsx">
+        <metrics statements="4" coveredstatements="4" conditionals="7" coveredconditionals="7" methods="1" coveredmethods="1"/>
+        <line num="11" count="5" type="stmt"/>
+        <line num="17" count="28" type="cond" truecount="2" falsecount="0"/>
+        <line num="19" count="6" type="stmt"/>
+        <line num="145" count="5" type="stmt"/>
+      </file>
+      <file name="index.ts" path="/Users/vijay/code/azure-DevOps-lab/addressbook-ui/src/components/Address/index.ts">
+        <metrics statements="4" coveredstatements="4" conditionals="0" coveredconditionals="0" methods="4" coveredmethods="4"/>
+        <line num="1" count="25" type="stmt"/>
+        <line num="2" count="13" type="stmt"/>
+        <line num="3" count="25" type="stmt"/>
+        <line num="4" count="25" type="stmt"/>
+      </file>
+    </package>
+    <package name="src.components.Layout">
+      <metrics statements="21" coveredstatements="21" conditionals="8" coveredconditionals="8" methods="8" coveredmethods="6"/>
+      <file name="Footer.tsx" path="/Users/vijay/code/azure-DevOps-lab/addressbook-ui/src/components/Layout/Footer.tsx">
+        <metrics statements="3" coveredstatements="3" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+        <line num="3" count="3" type="stmt"/>
+        <line num="4" count="11" type="stmt"/>
+        <line num="36" count="3" type="stmt"/>
+      </file>
+      <file name="Header.tsx" path="/Users/vijay/code/azure-DevOps-lab/addressbook-ui/src/components/Layout/Header.tsx">
+        <metrics statements="10" coveredstatements="10" conditionals="8" coveredconditionals="8" methods="3" coveredmethods="3"/>
+        <line num="2" count="3" type="stmt"/>
+        <line num="3" count="3" type="stmt"/>
+        <line num="5" count="3" type="stmt"/>
+        <line num="6" count="13" type="stmt"/>
+        <line num="7" count="13" type="stmt"/>
+        <line num="9" count="13" type="stmt"/>
+        <line num="15" count="13" type="stmt"/>
+        <line num="32" count="39" type="stmt"/>
+        <line num="78" count="39" type="stmt"/>
+        <line num="96" count="3" type="stmt"/>
+      </file>
+      <file name="Layout.tsx" path="/Users/vijay/code/azure-DevOps-lab/addressbook-ui/src/components/Layout/Layout.tsx">
+        <metrics statements="5" coveredstatements="5" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+        <line num="2" count="2" type="stmt"/>
+        <line num="3" count="2" type="stmt"/>
+        <line num="9" count="2" type="stmt"/>
+        <line num="10" count="6" type="stmt"/>
+        <line num="23" count="2" type="stmt"/>
+      </file>
+      <file name="index.ts" path="/Users/vijay/code/azure-DevOps-lab/addressbook-ui/src/components/Layout/index.ts">
+        <metrics statements="3" coveredstatements="3" conditionals="0" coveredconditionals="0" methods="3" coveredmethods="1"/>
+        <line num="1" count="1" type="stmt"/>
+        <line num="2" count="1" type="stmt"/>
+        <line num="3" count="3" type="stmt"/>
+      </file>
+    </package>
+    <package name="src.context">
+      <metrics statements="25" coveredstatements="24" conditionals="10" coveredconditionals="8" methods="7" coveredmethods="7"/>
+      <file name="ThemeContext.tsx" path="/Users/vijay/code/azure-DevOps-lab/addressbook-ui/src/context/ThemeContext.tsx">
+        <metrics statements="25" coveredstatements="24" conditionals="10" coveredconditionals="8" methods="7" coveredmethods="7"/>
+        <line num="1" count="12" type="stmt"/>
+        <line num="12" count="12" type="stmt"/>
+        <line num="18" count="12" type="stmt"/>
+        <line num="19" count="75" type="stmt"/>
+        <line num="20" count="69" type="cond" truecount="1" falsecount="1"/>
+        <line num="21" count="69" type="stmt"/>
+        <line num="22" count="69" type="cond" truecount="2" falsecount="0"/>
+        <line num="23" count="68" type="cond" truecount="1" falsecount="1"/>
+        <line num="25" count="0" type="stmt"/>
+        <line num="28" count="75" type="stmt"/>
+        <line num="29" count="75" type="stmt"/>
+        <line num="30" count="75" type="stmt"/>
+        <line num="31" count="75" type="stmt"/>
+        <line num="32" count="75" type="stmt"/>
+        <line num="35" count="75" type="stmt"/>
+        <line num="36" count="4" type="cond" truecount="2" falsecount="0"/>
+        <line num="39" count="75" type="stmt"/>
+        <line num="40" count="2" type="stmt"/>
+        <line num="43" count="75" type="stmt"/>
+        <line num="50" count="12" type="stmt"/>
+        <line num="51" count="26" type="stmt"/>
+        <line num="52" count="26" type="cond" truecount="2" falsecount="0"/>
+        <line num="53" count="2" type="stmt"/>
+        <line num="55" count="24" type="stmt"/>
+        <line num="58" count="12" type="stmt"/>
+      </file>
+    </package>
+    <package name="src.pages">
+      <metrics statements="136" coveredstatements="82" conditionals="38" coveredconditionals="14" methods="27" coveredmethods="14"/>
+      <file name="AddAddressPage.tsx" path="/Users/vijay/code/azure-DevOps-lab/addressbook-ui/src/pages/AddAddressPage.tsx">
+        <metrics statements="19" coveredstatements="11" conditionals="2" coveredconditionals="1" methods="2" coveredmethods="1"/>
+        <line num="1" count="2" type="stmt"/>
+        <line num="2" count="2" type="stmt"/>
+        <line num="4" count="2" type="stmt"/>
+        <line num="5" count="2" type="stmt"/>
+        <line num="7" count="2" type="stmt"/>
+        <line num="8" count="5" type="stmt"/>
+        <line num="9" count="5" type="stmt"/>
+        <line num="10" count="5" type="stmt"/>
+        <line num="12" count="5" type="stmt"/>
+        <line num="13" count="0" type="stmt"/>
+        <line num="14" count="0" type="stmt"/>
+        <line num="15" count="0" type="stmt"/>
+        <line num="16" count="0" type="stmt"/>
+        <line num="17" count="0" type="stmt"/>
+        <line num="19" count="0" type="stmt"/>
+        <line num="20" count="0" type="stmt"/>
+        <line num="22" count="0" type="stmt"/>
+        <line num="26" count="5" type="stmt"/>
+        <line num="58" count="2" type="stmt"/>
+      </file>
+      <file name="EditAddressPage.tsx" path="/Users/vijay/code/azure-DevOps-lab/addressbook-ui/src/pages/EditAddressPage.tsx">
+        <metrics statements="40" coveredstatements="27" conditionals="14" coveredconditionals="7" methods="5" coveredmethods="3"/>
+        <line num="1" count="2" type="stmt"/>
+        <line num="2" count="2" type="stmt"/>
+        <line num="4" count="2" type="stmt"/>
+        <line num="5" count="2" type="stmt"/>
+        <line num="7" count="2" type="stmt"/>
+        <line num="8" count="9" type="stmt"/>
+        <line num="9" count="9" type="stmt"/>
+        <line num="10" count="9" type="stmt"/>
+        <line num="11" count="9" type="stmt"/>
+        <line num="12" count="9" type="stmt"/>
+        <line num="13" count="9" type="stmt"/>
+        <line num="15" count="9" type="stmt"/>
+        <line num="16" count="5" type="stmt"/>
+        <line num="17" count="5" type="cond" truecount="1" falsecount="1"/>
+        <line num="18" count="5" type="stmt"/>
+        <line num="19" count="5" type="stmt"/>
+        <line num="20" count="5" type="stmt"/>
+        <line num="21" count="5" type="stmt"/>
+        <line num="23" count="0" type="stmt"/>
+        <line num="24" count="0" type="stmt"/>
+        <line num="26" count="5" type="stmt"/>
+        <line num="30" count="5" type="stmt"/>
+        <line num="33" count="9" type="stmt"/>
+        <line num="34" count="0" type="cond" truecount="0" falsecount="2"/>
+        <line num="35" count="0" type="stmt"/>
+        <line num="36" count="0" type="stmt"/>
+        <line num="37" count="0" type="stmt"/>
+        <line num="38" count="0" type="stmt"/>
+        <line num="39" count="0" type="stmt"/>
+        <line num="41" count="0" type="stmt"/>
+        <line num="42" count="0" type="stmt"/>
+        <line num="44" count="0" type="stmt"/>
+        <line num="48" count="9" type="cond" truecount="2" falsecount="0"/>
+        <line num="49" count="5" type="stmt"/>
+        <line num="56" count="4" type="cond" truecount="2" falsecount="2"/>
+        <line num="57" count="0" type="stmt"/>
+        <line num="68" count="0" type="stmt"/>
+        <line num="75" count="4" type="cond" truecount="1" falsecount="1"/>
+        <line num="99" count="4" type="stmt"/>
+        <line num="132" count="2" type="stmt"/>
+      </file>
+      <file name="HomePage.tsx" path="/Users/vijay/code/azure-DevOps-lab/addressbook-ui/src/pages/HomePage.tsx">
+        <metrics statements="4" coveredstatements="4" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+        <line num="2" count="2" type="stmt"/>
+        <line num="4" count="2" type="stmt"/>
+        <line num="5" count="7" type="stmt"/>
+        <line num="100" count="2" type="stmt"/>
+      </file>
+      <file name="UsersPage.tsx" path="/Users/vijay/code/azure-DevOps-lab/addressbook-ui/src/pages/UsersPage.tsx">
+        <metrics statements="69" coveredstatements="36" conditionals="22" coveredconditionals="6" methods="15" coveredmethods="5"/>
+        <line num="1" count="2" type="stmt"/>
+        <line num="2" count="2" type="stmt"/>
+        <line num="4" count="2" type="stmt"/>
+        <line num="5" count="2" type="stmt"/>
+        <line num="9" count="2" type="stmt"/>
+        <line num="10" count="21" type="stmt"/>
+        <line num="11" count="21" type="stmt"/>
+        <line num="12" count="21" type="stmt"/>
+        <line num="13" count="21" type="stmt"/>
+        <line num="14" count="21" type="stmt"/>
+        <line num="15" count="21" type="stmt"/>
+        <line num="16" count="21" type="stmt"/>
+        <line num="17" count="21" type="stmt"/>
+        <line num="18" count="21" type="stmt"/>
+        <line num="19" count="21" type="stmt"/>
+        <line num="20" count="21" type="stmt"/>
+        <line num="22" count="21" type="stmt"/>
+        <line num="23" count="7" type="stmt"/>
+        <line num="24" count="7" type="stmt"/>
+        <line num="25" count="7" type="stmt"/>
+        <line num="26" count="7" type="stmt"/>
+        <line num="27" count="7" type="stmt"/>
+        <line num="28" count="7" type="stmt"/>
+        <line num="30" count="0" type="stmt"/>
+        <line num="31" count="0" type="stmt"/>
+        <line num="33" count="7" type="stmt"/>
+        <line num="37" count="21" type="stmt"/>
+        <line num="38" count="7" type="stmt"/>
+        <line num="42" count="21" type="stmt"/>
+        <line num="43" count="14" type="cond" truecount="1" falsecount="1"/>
+        <line num="44" count="14" type="stmt"/>
+        <line num="46" count="0" type="stmt"/>
+        <line num="47" count="0" type="stmt"/>
+        <line num="48" count="0" type="cond" truecount="0" falsecount="3"/>
+        <line num="50" count="0" type="stmt"/>
+        <line num="55" count="0" type="stmt"/>
+        <line num="57" count="0" type="stmt"/>
+        <line num="66" count="0" type="stmt"/>
+        <line num="70" count="21" type="stmt"/>
+        <line num="71" count="0" type="cond" truecount="0" falsecount="2"/>
+        <line num="72" count="0" type="stmt"/>
+        <line num="73" count="0" type="stmt"/>
+        <line num="74" count="0" type="stmt"/>
+        <line num="75" count="0" type="stmt"/>
+        <line num="76" count="0" type="stmt"/>
+        <line num="78" count="0" type="stmt"/>
+        <line num="79" count="0" type="stmt"/>
+        <line num="81" count="0" type="stmt"/>
+        <line num="85" count="21" type="stmt"/>
+        <line num="86" count="0" type="stmt"/>
+        <line num="87" count="0" type="stmt"/>
+        <line num="88" count="0" type="stmt"/>
+        <line num="89" count="0" type="stmt"/>
+        <line num="90" count="0" type="stmt"/>
+        <line num="92" count="0" type="stmt"/>
+        <line num="93" count="0" type="stmt"/>
+        <line num="94" count="0" type="stmt"/>
+        <line num="96" count="0" type="stmt"/>
+        <line num="100" count="21" type="stmt"/>
+        <line num="101" count="0" type="stmt"/>
+        <line num="102" count="0" type="stmt"/>
+        <line num="105" count="21" type="stmt"/>
+        <line num="111" count="21" type="stmt"/>
+        <line num="134" count="63" type="stmt"/>
+        <line num="136" count="0" type="stmt"/>
+        <line num="164" count="0" type="stmt"/>
+        <line num="194" count="0" type="stmt"/>
+        <line num="210" count="0" type="stmt"/>
+        <line num="220" count="2" type="stmt"/>
+      </file>
+      <file name="index.ts" path="/Users/vijay/code/azure-DevOps-lab/addressbook-ui/src/pages/index.ts">
+        <metrics statements="4" coveredstatements="4" conditionals="0" coveredconditionals="0" methods="4" coveredmethods="4"/>
+        <line num="1" count="3" type="stmt"/>
+        <line num="2" count="3" type="stmt"/>
+        <line num="3" count="3" type="stmt"/>
+        <line num="4" count="3" type="stmt"/>
+      </file>
+    </package>
+  </project>
+</coverage>
